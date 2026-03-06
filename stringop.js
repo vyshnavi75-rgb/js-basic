@@ -17,4 +17,10 @@ function reverseString(str) {
     return str.split('').reverse().join('');
 }
 
-console.log(reverseString("javascript")); 
+console.log(reverseString("javascript"));
+
+function reverseString(str) {
+    return str.split('').reverse().join('');
+}
+
+console.log(reverseString("javascript"));
